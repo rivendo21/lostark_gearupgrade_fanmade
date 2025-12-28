@@ -1,0 +1,107 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&display=swap");
+
+body {
+  background-color: rgb(3, 4, 24);
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  margin-top: 100px;
+  padding-bottom: 50px;
+  justify-content: center;
+  align-items: center;
+  font-family: "Orbitron";
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(60, 70, 212);
+  padding: 20px 30px;
+  border-radius: 15px;
+}
+
+.button {
+  background-color: #4caf50;
+  padding: 20px 30px;
+  border: none;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+#gold {
+  position: fixed;
+  top: 0;
+  left: 0;
+  border: none;
+  color: white;
+  font-size: 16px;
+  margin: 10px 2px;
+  background-color: #4caf50;
+  padding: 20px 30px;
+  border-radius: 20px;
+}
+
+.button:hover {
+  background-color: green;
+}
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: #999;
+}
+
+.yellow-button {
+  background-color: yellow;
+  padding: 20px 30px;
+  border: none;
+  color: black;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+.yellow-button:hover {
+  background-color: rgba(255, 255, 0, 0.363);
+}
+
+.yellow-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: #999;
+}
+
+.red-button {
+  background-color: red;
+  padding: 20px 30px;
+  border: none;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.red-button:hover {
+  background-color: rgba(255, 0, 0, 0.363);
+}
+
+.red-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: #999;
+}

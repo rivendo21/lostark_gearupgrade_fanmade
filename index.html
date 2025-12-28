@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Number Guessing</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <h1>
+        Welcome to this Lost ark gear simulator challenge test your luck in a
+        fanmade game
+      </h1>
+      <h2>To complete this challenge i will give you gold to spend</h2>
+      <p>it might be scuffed but ey you can always swipe for more</p>
+      <div id="container">
+        <p id="gold"></p>
+      </div>
+
+      <p>level 1: success rate : 90% || cost : 1500 gold</p>
+      <button class="button" onclick="upgrade(0.9, 'result',1500,this)">
+        Upgrade
+      </button>
+      <span id="result"></span>
+      <p>level 2: success rate : 80% || cost : 2500 gold</p>
+      <button class="button" onclick="upgrade(0.8, 'result2',2500 ,this)">
+        Upgrade
+      </button>
+      <span id="result2"></span>
+      <p>level 3: success rate : 70% || cost : 4000 gold</p>
+      <button class="button" onclick="upgrade(0.7, 'result3',4000, this)">
+        Upgrade
+      </button>
+      <span id="result3"></span>
+      <p>level 4: success rate : 50% || cost : 6000 gold</p>
+      <button class="button" onclick="upgrade(0.5, 'result4',6000, this)">
+        Upgrade
+      </button>
+      <span id="result4"></span>
+      <p>level 5: success rate : 30% || cost : 8000 gold</p>
+      <button class="button" onclick="upgrade(0.3, 'result5',8000,this)">
+        Upgrade
+      </button>
+      <span id="result5"></span>
+      <p>level 6: success rate : 20% || cost : 10000 gold</p>
+      <button class="button" onclick="upgrade(0.2, 'result6',10000,this)">
+        Upgrade
+      </button>
+      <span id="result6"></span>
+      <p>level 7: success rate : 19% || cost : 11000 gold</p>
+      <button
+        class="yellow-button"
+        onclick="upgrade(0.19, 'result7',11000 , this)"
+      >
+        Upgrade
+      </button>
+      <span id="result7"></span>
+      <p>level 8: success rate : 16% || cost : 12000 gold</p>
+      <button
+        class="yellow-button"
+        onclick="upgrade(0.16, 'result8',12000 , this)"
+      >
+        Upgrade
+      </button>
+      <span id="result8"></span>
+      <p>level 9: success rate : 10% || cost : 15000 gold</p>
+      <button
+        class="yellow-button"
+        onclick="upgrade(0.1, 'result9',15000 , this)"
+      >
+        Upgrade
+      </button>
+      <span id="result9"></span>
+      <p>level 10: success rate : 7% || cost : 20000 gold</p>
+      <button
+        class="yellow-button"
+        onclick="upgrade(0.07, 'result10',20000, this)"
+      >
+        Upgrade
+      </button>
+      <span id="result10"></span>
+      <p>level 11: success rate : 5% || cost : 21000 gold</p>
+      <button
+        class="yellow-button"
+        onclick="upgrade(0.05, 'result11',21000,this)"
+      >
+        Upgrade
+      </button>
+      <span id="result11"></span>
+      <p>level 12: success rate : 4% || cost : 23000 gold</p>
+      <button
+        class="yellow-button"
+        onclick="upgrade(0.04, 'result12',23000,this)"
+      >
+        Upgrade
+      </button>
+      <span id="result12"></span>
+      <p>level 13: success rate : 3% || cost : 25000 gold</p>
+      <button
+        class="yellow-button"
+        onclick="upgrade(0.03, 'result13',25000, this)"
+      >
+        Upgrade
+      </button>
+      <span id="result13"></span>
+      <p>level 14: success rate : 2% || cost : 28000 gold</p>
+      <button
+        class="red-button"
+        onclick="upgrade(0.02, 'result14',28000, this)"
+      >
+        Upgrade
+      </button>
+      <span id="result14"></span>
+      <p>level 15: success rate : 1% || cost : 30000 gold</p>
+      <button
+        class="red-button"
+        onclick="upgrade(0.01, 'result15',30000 ,this)"
+      >
+        Upgrade
+      </button>
+      <span id="result15"></span>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
